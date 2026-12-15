@@ -67,3 +67,21 @@ git -C "$HOME/.agents/skills/character-style-transfer-1117" pull --ff-only
 更换参考图时，Skill 会从新图重新分析。参考图只拍到面部时，建议另附全身图，或直接说明你想要的头身比例和站姿。
 
 [查看完整指令](SKILL.md) · [查看界面配置](agents/openai.yaml) · [Codex 技能使用说明](https://developers.openai.com/codex/skills/)
+
+## 许可与署名
+
+本仓库的原创 Skill 指令、配置与说明文档采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。你可以用于商业项目，也可以复制、改编和再分发。分享原文或改编版时，请保留作者署名、来源和许可链接。如有改动，请标明修改并保留已有的修改说明。
+
+分享原版时，可以直接复制下面这段署名。
+
+> 《BUG人风格迁移提示词》© 2026 BUG人（[wqd123456](https://github.com/wqd123456)）
+>
+> 来源：[GitHub 原仓库](https://github.com/wqd123456/character-style-transfer)
+>
+> 许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+>
+> 修改情况：未修改。
+
+分享改编版时，把「未修改」换成实际修改内容，例如「调整了角色比例分析步骤，新增了测试图对照示例」。
+
+[查看完整许可条款](LICENSE)
