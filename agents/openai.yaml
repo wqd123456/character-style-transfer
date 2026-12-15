@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色画风迁移完整总指令"
+  short_description: "根据人物参考图提炼完整中文画风提示词，原样保留11.17总指令"
+  default_prompt: "使用 $character-style-transfer-1117，根据我提供的人物原始参考图，编写可脱离图片独立用于文生图的完整中文提示词。"
